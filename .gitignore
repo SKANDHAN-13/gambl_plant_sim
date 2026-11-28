@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+out/*
+!out/gambl_plant.gif
+!out/step2_overview.png
+!out/step2_permeator.png
+!out/step2_blanket.png

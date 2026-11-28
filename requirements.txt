@@ -1,0 +1,4 @@
+# Isaac Sim itself: pip install "isaacsim[all,extscache]==4.5.0" --extra-index-url https://pypi.nvidia.com
+numpy>=1.26,<2
+matplotlib>=3.8
+Pillow>=10
